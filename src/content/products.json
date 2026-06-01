@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "title": "Products - Chakwal Stone & Granite Co.",
+    "description": "Discover our curated selection of premium natural stones, sourced from the finest quarries."
+  },
+  "header": {
+    "title": "Our Collection",
+    "description": "Discover our curated selection of premium natural stones, sourced from the finest quarries. Each piece tells a unique geological story, ready to become the foundation of your next architectural masterpiece."
+  },
+  "filters": [
+    { "id": "all", "label": "All Products" },
+    { "id": "marble", "label": "Marble" },
+    { "id": "granite", "label": "Granite" },
+    { "id": "chakwal-stone", "label": "Chakwal Stone" },
+    { "id": "cladding", "label": "Cladding" }
+  ],
+  "loadMore": {
+    "label": "Load More Products",
+    "initialCount": 6,
+    "increment": 3
+  },
+  "detailPage": {
+    "breadcrumb": {
+      "productsLabel": "Products"
+    },
+    "specificationsTitle": "Technical Specifications",
+    "relatedSection": {
+      "title": "Related Collection",
+      "description": "Discover similar natural stones that complement the rugged beauty of our premium collection."
+    }
+  },
+  "products": [
+    {
+      "id": "carrara-white",
+      "slug": "carrara-white",
+      "name": "Carrara White",
+      "description": "Classic white marble with delicate, feathery grey veining. Ideal for elegant interiors and statement pieces.",
+      "category": "marble",
+      "categoryLabel": "Marble",
+      "image": {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAihtLQUuUhS8zUdhp5blAwpwDd74wc3QRoAHyCeueiLEptJbC7yo0u--TK3USQzkIqD5lxwuZHI0bOnzaKT4evsdCq2KImxOk_Yqa-htlYe49vZ4qOJ_j4ZmPIeAX09YRuqi2P2Jc1eljJUCdiRA16o1SKEwurLSO2Q4IVKWs_UO2gUBGPhQVWpIvnO3Tym_3d2xofR7zR1BprvSHgsNfFefOdLDy5vy46zTcT0tVXrhiQKiu7kA2idkOOmRUItkxYdz5UQH9aWYE",
+        "alt": "Carrara White marble slab with grey veining"
+      },
+      "detail": {
+        "paragraphs": [
+          "Renowned for its luminous white field and soft grey veining, Carrara White marble has defined luxury interiors for centuries. Quarried in Tuscany, each slab carries a refined geological character suited to high-end residential and hospitality spaces.",
+          "Its polished surface reflects light beautifully, making it a preferred choice for flooring, countertops, vanity tops, and feature walls where elegance and timeless appeal are essential."
+        ],
+        "gallery": [
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAihtLQUuUhS8zUdhp5blAwpwDd74wc3QRoAHyCeueiLEptJbC7yo0u--TK3USQzkIqD5lxwuZHI0bOnzaKT4evsdCq2KImxOk_Yqa-htlYe49vZ4qOJ_j4ZmPIeAX09YRuqi2P2Jc1eljJUCdiRA16o1SKEwurLSO2Q4IVKWs_UO2gUBGPhQVWpIvnO3Tym_3d2xofR7zR1BprvSHgsNfFefOdLDy5vy46zTcT0tVXrhiQKiu7kA2idkOOmRUItkxYdz5UQH9aWYE",
+            "alt": "Carrara White marble main view"
+          },
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuA3fbg6amwiwwsj3Sy2KxenS9Y90wPnp2r0sIsGM73ew2MJ1DksYG50W-zgLKXFpJrINa0kTl5Ex4hqis68n2l53OgA49NYzdMewVjg1_UK5VwnXFv0WjklNIHiSbaNDN8mPoscbP9mDBU9wEzcgD-xJnt-1SE881Tys9FfRg8i4ubxN9zxII37aREROAU6olmeMMbaupc-Hv5XNoQxf7vx4oddTz1A6ZFf3sLAXAUygVSqGgVyouiE7iM2ZTsT_mLnABa0JNIR1lw",
+            "alt": "Carrara White marble close-up"
+          }
+        ],
+        "specifications": [
+          { "label": "Compression Strength", "value": "131 MPa" },
+          { "label": "Water Absorption", "value": "< 0.2%" },
+          { "label": "Density", "value": "2.71 g/cm³" },
+          { "label": "Available Finishes", "value": "Polished, Honed, Brushed" }
+        ],
+        "relatedSlugs": ["verde-alpi", "roman-travertine", "absolute-black"]
+      }
+    },
+    {
+      "id": "chakwal-sandstone",
+      "slug": "chakwal-sandstone",
+      "name": "Chakwal Sandstone",
+      "description": "Locally sourced, durable sandstone featuring warm desert hues. Perfect for exterior cladding and rustic applications.",
+      "category": "chakwal-stone",
+      "categoryLabel": "Chakwal Stone",
+      "image": {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDPsbXxJ9YHAjYmmqZ5Ci1IPN9Y5Bc7fTIH6HamvXq5mKVk-201BCg8ItG83UyuRrTfhO6bjsNpNk9aUt_yPP2XgECK30O03-cgmHxFh_ANrHyxswnm2agFiGC433JMIS96itaWKOEG2VVyUNRR6WITSpq9C9ahA9CMg1CnTUHPg4TzKMq9GahvKhHVvmD19iAwr3DoANL_VCzC4WQprZSaY0deJDlg9kcJyYPsUoa94qNG_pkUjuT_BKojsIVljurhK8CqS4Xsy8Q",
+        "alt": "Chakwal sandstone block with warm earthy tones"
+      },
+      "detail": {
+        "paragraphs": [
+          "Sourced from the deep quarries of the Potohar plateau, this exquisite natural stone offers unparalleled durability and a rich palette of earthy tones, perfect for establishing architectural permanence.",
+          "Every block tells a story forged over millennia. Its distinct character is defined by its robust compression strength and remarkable resistance to weathering, making it an ideal choice for both commanding exterior elevations and striking interior feature walls."
+        ],
+        "gallery": [
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAQTOmV7678-bxCo1pf5V7ONWXHNxKKzpRonJsD_liY7kTpjWci28-WBIpNB2ETv05XsLcHNtdJSc_M4SCStau77fuYTo-HGSJo9ncg1GdJxBge6WvGg8drYInec4e6MLz4lcW0frpsw0gFA2zMLb3p3smO2hiG-PxV_7lQLs6QKJ2i6IO075LPTpxKZaVSupHGrpnYl5weNA3yGHErEH21IbqHHkJQDRielmf5EJ_YK4NH9CPPmFvK1RHc2KM6hcESWl-Oy3-n1m8",
+            "alt": "Premium Chakwal Stone main view"
+          },
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuACcsK9CtV-95xVwXJwfSdDVyhkTumhm8EvIgqGxRuOkJRHXNRwDzd0bOsgmTqY-Sk8ttSMFhq4NXHBGQpleoDrscwM0nR9R_LnXIbQOs7YqOI5x0M6HybmfLJcUM1YkAAiO6e9LlePfZ4-lUfkhzjwYivbkntNmQxfXYNQ3mqYkkAYnPqgVGj7_V4jrIVFxIrCRDKQLWPOaXhje2aqhP8iTfGI-naz79lbypTjxqDUrnnV_jT62Cq0MpJ2xO0Kuq76Q-udlXIXk0Y",
+            "alt": "Chakwal Stone texture detail"
+          },
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCF3tQxDq5fCmusO_-spAL5V9QINkhcfM3Mw9bKJ69coSIPRsPwtkrW2UmxZmiW1ZAsBxSDExZcxJF5q2viZu-zs9s1sP_VLuRclFGtxTgUhATrmeOydoQ7S_1PiQW2a9W9pouQrIubjT7oC82ijh5tr-Pl9QjjV-oRKeF_uctOlaHRbwnDqNek_AIgEs0RBdEl-g3VVf5TF6UkAZXxqh3YgOip5jrpoJhyAPA361J0iK-9OuCvtU7K9QID-o5mtT3O9687S1gudeA",
+            "alt": "Chakwal Stone exterior application"
+          },
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCGplrkqOqKqpcgd37NPSfp4kiV5Q3g9UW1tVoRycnM4HOGEtsZyphUtSQZo3XiQJEEbOLkIiWEH-jNKKMCHXM_a4yjHLDGUw39TeD47cEOQe1GS9O0xOAMbfHa_fuZijKyEbGomjc2UYNUN_-pbODc9U2GbTUsUk_Uc_Pa0jy8vqnW9-hBYOIrqaPdvG7AZw2NxcLAsEEbpoJL3EMtyAABWh8g__OHJXaSd5aM-t33F4hWT6ustS5enjX23TBCxHb1bQ_F8XJymYk",
+            "alt": "Chakwal Stone facade detail"
+          }
+        ],
+        "specifications": [
+          { "label": "Compression Strength", "value": "125 MPa" },
+          { "label": "Water Absorption", "value": "< 0.5%" },
+          { "label": "Density", "value": "2.65 g/cm³" },
+          { "label": "Available Finishes", "value": "Natural, Honed, Bush-Hammered" }
+        ],
+        "relatedSlugs": ["rustic-slate-ledgestone", "roman-travertine", "carrara-white"]
+      }
+    },
+    {
+      "id": "absolute-black",
+      "slug": "absolute-black",
+      "name": "Absolute Black",
+      "description": "Dense, uniform black granite offering ultimate durability and a sleek, modern finish for high-traffic surfaces.",
+      "category": "granite",
+      "categoryLabel": "Granite",
+      "image": {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuABiSlmIr_-rrfksIbH0bf2fPeQqSu8vrO67qrX-0kcgunBTS9w7c6fU8D43BYGA5j1lRwwNaEkHcUqTQZwi6DT46_XVXqClqs1GHqfpuQtAYirZejv-9elrpYgAD-hwq4l7P95aN4x8GUvyolYPycIl5FjBW7UW5Kw_fGka9pJR2iWI85GXiPwwjXUA4EVQLZc7XN1vEZ-rK_hS_jdr-ekvg37MqQONRhiqLcUYjmD6zldgiCBfd21l9vWDN8-5l5enkswFh-H-fU",
+        "alt": "Absolute Black polished granite slab"
+      },
+      "detail": {
+        "paragraphs": [
+          "Absolute Black granite is prized for its deep, consistent coloration and exceptional hardness. Its non-porous structure and heat resistance make it one of the most practical and visually striking choices for modern kitchens and commercial surfaces.",
+          "The stone's uniform appearance creates a bold, minimalist aesthetic while delivering the durability required for high-traffic environments and demanding architectural specifications."
+        ],
+        "gallery": [
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuABiSlmIr_-rrfksIbH0bf2fPeQqSu8vrO67qrX-0kcgunBTS9w7c6fU8D43BYGA5j1lRwwNaEkHcUqTQZwi6DT46_XVXqClqs1GHqfpuQtAYirZejv-9elrpYgAD-hwq4l7P95aN4x8GUvyolYPycIl5FjBW7UW5Kw_fGka9pJR2iWI85GXiPwwjXUA4EVQLZc7XN1vEZ-rK_hS_jdr-ekvg37MqQONRhiqLcUYjmD6zldgiCBfd21l9vWDN8-5l5enkswFh-H-fU",
+            "alt": "Absolute Black granite main view"
+          },
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAhdprETo4HpqtWYzzkrhYuWd9iRIBKGmBMXgYAzrVBeJst-S_noKrKd1rGLHzAUcgX5u6G9eq7W7FcbL7s__kT2gTT7lZq9bYze4iNDdInfSEhjlCdD8_WN08qHAnVQt_e1wo0p9i6urYGp2O3NfyIHCAGCNng2Plq-eDN-ycX2j7wBh7zGYLFoqa5AMAPzVd_zM8rNjeyjlmhUK87PhfK8kcnfZH0ynuJst-nLP0kqd18594W2cCpM81SeVfq8sQCQGkUeUV6kMk",
+            "alt": "Absolute Black granite surface detail"
+          }
+        ],
+        "specifications": [
+          { "label": "Compression Strength", "value": "180 MPa" },
+          { "label": "Water Absorption", "value": "< 0.1%" },
+          { "label": "Density", "value": "2.97 g/cm³" },
+          { "label": "Available Finishes", "value": "Polished, Honed, Leathered" }
+        ],
+        "relatedSlugs": ["carrara-white", "verde-alpi", "chakwal-sandstone"]
+      }
+    },
+    {
+      "id": "rustic-slate-ledgestone",
+      "slug": "rustic-slate-ledgestone",
+      "name": "Rustic Slate Ledgestone",
+      "description": "Textured split-face cladding that adds immense depth and organic character to feature walls and facades.",
+      "category": "cladding",
+      "categoryLabel": "Wall Cladding",
+      "image": {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBGCqgZ-xB_XCIL70mQDscIyrE6E3hKEppHVplhIS_k1L2spSs80-rPcL1D8ta7ZwMx7nkHvpNWO2N2VbyWYUeFke-G7ZLxqp8z-dOxQfSkrNU87b7GhVBdB85C7TLbLvRNBG25LYtfH5xWxGwozHOC5Qg7D0QFWIaAzil62P6V7MNdBt8dIUNgihivQ35GaIC7t2JcujsYJKNP0jF7MGuL_G5oR_A7AvpMf1o6GyeawfvJ_HGVrsiPs3FzptawS_1d5VSo5FzPtV8",
+        "alt": "Rustic slate ledgestone wall cladding"
+      },
+      "detail": {
+        "paragraphs": [
+          "Rustic Slate Ledgestone delivers a dramatic split-face texture that transforms ordinary walls into architectural focal points. Each piece is carefully selected for tonal variation and dimensional depth.",
+          "Ideal for exterior facades, boundary walls, fireplaces, and interior accent features, this cladding combines natural beauty with long-lasting performance in varied climate conditions."
+        ],
+        "gallery": [
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBGCqgZ-xB_XCIL70mQDscIyrE6E3hKEppHVplhIS_k1L2spSs80-rPcL1D8ta7ZwMx7nkHvpNWO2N2VbyWYUeFke-G7ZLxqp8z-dOxQfSkrNU87b7GhVBdB85C7TLbLvRNBG25LYtfH5xWxGwozHOC5Qg7D0QFWIaAzil62P6V7MNdBt8dIUNgihivQ35GaIC7t2JcujsYJKNP0jF7MGuL_G5oR_A7AvpMf1o6GyeawfvJ_HGVrsiPs3FzptawS_1d5VSo5FzPtV8",
+            "alt": "Rustic Slate Ledgestone main view"
+          },
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDZ-d7yfifIa7bEs41f0wmboy0dt3KqeZyWjPirTptvytQuED_OSwG1R9qYZZRq-wnNjjppzHUPiHF_fueX-pFgi7YcuNd0hXtNFSmGO0ulv3S7n_KQivWbqsZ-iHpHeBDFvhm5UftgNu7yCkuJ9hw-1orF904lKTXBagRfQFx-dXi_M7xLHGw1cbOTRkvOuK2Fu_mJrplLXijTEN-KWGCg1jjbAQm_ViJbWAFJ9HlSqq2zAN8fukdxYF4qS1erZU4GcyVV96Osc7g",
+            "alt": "Rustic Slate Ledgestone texture"
+          }
+        ],
+        "specifications": [
+          { "label": "Panel Thickness", "value": "20–40 mm" },
+          { "label": "Water Absorption", "value": "< 1.0%" },
+          { "label": "Format", "value": "Linear Ledgestone" },
+          { "label": "Available Finishes", "value": "Split-Face, Natural" }
+        ],
+        "relatedSlugs": ["chakwal-sandstone", "roman-travertine", "absolute-black"]
+      }
+    },
+    {
+      "id": "verde-alpi",
+      "slug": "verde-alpi",
+      "name": "Verde Alpi",
+      "description": "An exotic, deep green marble with striking white veining. A bold choice for sophisticated accent pieces.",
+      "category": "marble",
+      "categoryLabel": "Stone Slabs",
+      "image": {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAfPdEOb6xGHB4Y_tgDluFEy9fdAO99FQdK1gX-cS3INbc5qn6qx0Dxt9Pwsh3xdDVTdXCfI-SVUVocXDfMR-XiVkJTE1-kcJfWRa7jAQIl1vHFFxskNnyFoY7hjN04vEJ4nC_xof8t1nNXCvAbTRamZhi2vnAsi9SlxDeSz-8KwMJY9oqPjCWZ1bvdKNa2-5KGCTi_bvvXqcEq9eEG31Dbu7hXI97kWojtFCaajIzmmFHQFJpfD-xX1UH5WNX2ADZuzbDCESniThY",
+        "alt": "Verde Alpi green marble slab"
+      },
+      "detail": {
+        "paragraphs": [
+          "Verde Alpi marble captivates with its intense emerald tones and dramatic white veining. Sourced from alpine quarries, it brings a rare chromatic depth to luxury interiors and bespoke architectural elements.",
+          "This exotic stone is ideal for statement walls, bar tops, and accent surfaces where a bold, sophisticated visual impact is desired without compromising on natural stone authenticity."
+        ],
+        "gallery": [
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAfPdEOb6xGHB4Y_tgDluFEy9fdAO99FQdK1gX-cS3INbc5qn6qx0Dxt9Pwsh3xdDVTdXCfI-SVUVocXDfMR-XiVkJTE1-kcJfWRa7jAQIl1vHFFxskNnyFoY7hjN04vEJ4nC_xof8t1nNXCvAbTRamZhi2vnAsi9SlxDeSz-8KwMJY9oqPjCWZ1bvdKNa2-5KGCTi_bvvXqcEq9eEG31Dbu7hXI97kWojtFCaajIzmmFHQFJpfD-xX1UH5WNX2ADZuzbDCESniThY",
+            "alt": "Verde Alpi marble main view"
+          },
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuA3fbg6amwiwwsj3Sy2KxenS9Y90wPnp2r0sIsGM73ew2MJ1DksYG50W-zgLKXFpJrINa0kTl5Ex4hqis68n2l53OgA49NYzdMewVjg1_UK5VwnXFv0WjklNIHiSbaNDN8mPoscbP9mDBU9wEzcgD-xJnt-1SE881Tys9FfRg8i4ubxN9zxII37aREROAU6olmeMMbaupc-Hv5XNoQxf7vx4oddTz1A6ZFf3sLAXAUygVSqGgVyouiE7iM2ZTsT_mLnABa0JNIR1lw",
+            "alt": "Verde Alpi marble veining detail"
+          }
+        ],
+        "specifications": [
+          { "label": "Compression Strength", "value": "120 MPa" },
+          { "label": "Water Absorption", "value": "< 0.3%" },
+          { "label": "Density", "value": "2.68 g/cm³" },
+          { "label": "Available Finishes", "value": "Polished, Honed" }
+        ],
+        "relatedSlugs": ["carrara-white", "roman-travertine", "absolute-black"]
+      }
+    },
+    {
+      "id": "roman-travertine",
+      "slug": "roman-travertine",
+      "name": "Roman Travertine",
+      "description": "Classic vein-cut travertine with characteristic linear pitting and warm beige tones. Timeless elegance.",
+      "category": "marble",
+      "categoryLabel": "Stone Slabs",
+      "image": {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBmWeUOAxChbcfLThiFNQ-LknkpaxVOYyL3ADqmf4cSanUSUKj1OQR2HTW856aA_h43Ijh4N2_hqGFWNTmP2FkO65eBS2O9AuuHEYcMjhfkXgD0690l9QQgVoWBq2dc15SKyCAcD8f_gM5c3RILJ_nXfUv2s2ecn9AtTtvHS3r5DHHpkNlstVIcn2KWMfySmRqIpZJU4ZaB6n9Mthd6wnLOJL0PWZ1rWo2eba7eKCa0JStVSQ2pAeWNjSjkiRU8dtf3j5ondEU69Zg",
+        "alt": "Roman Travertine honed slab"
+      },
+      "detail": {
+        "paragraphs": [
+          "Roman Travertine embodies classical architectural heritage with its warm beige palette and distinctive linear pitting. Vein-cut processing reveals the stone's natural banding and creates a refined, directional texture.",
+          "Highly versatile for flooring, wall cladding, and outdoor paving, travertine ages gracefully and develops a rich patina that enhances its character over time."
+        ],
+        "gallery": [
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBmWeUOAxChbcfLThiFNQ-LknkpaxVOYyL3ADqmf4cSanUSUKj1OQR2HTW856aA_h43Ijh4N2_hqGFWNTmP2FkO65eBS2O9AuuHEYcMjhfkXgD0690l9QQgVoWBq2dc15SKyCAcD8f_gM5c3RILJ_nXfUv2s2ecn9AtTtvHS3r5DHHpkNlstVIcn2KWMfySmRqIpZJU4ZaB6n9Mthd6wnLOJL0PWZ1rWo2eba7eKCa0JStVSQ2pAeWNjSjkiRU8dtf3j5ondEU69Zg",
+            "alt": "Roman Travertine main view"
+          },
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBmWeUOAxChbcfLThiFNQ-LknkpaxVOYyL3ADqmf4cSanUSUKj1OQR2HTW856aA_h43Ijh4N2_hqGFWNTmP2FkO65eBS2O9AuuHEYcMjhfkXgD0690l9QQgVoWBq2dc15SKyCAcD8f_gM5c3RILJ_nXfUv2s2ecn9AtTtvHS3r5DHHpkNlstVIcn2KWMfySmRqIpZJU4ZaB6n9Mthd6wnLOJL0PWZ1rWo2eba7eKCa0JStVSQ2pAeWNjSjkiRU8dtf3j5ondEU69Zg",
+            "alt": "Roman Travertine surface texture"
+          }
+        ],
+        "specifications": [
+          { "label": "Compression Strength", "value": "90 MPa" },
+          { "label": "Water Absorption", "value": "< 1.5%" },
+          { "label": "Density", "value": "2.48 g/cm³" },
+          { "label": "Available Finishes", "value": "Honed, Filled, Brushed" }
+        ],
+        "relatedSlugs": ["carrara-white", "verde-alpi", "chakwal-sandstone"]
+      }
+    }
+  ]
+}

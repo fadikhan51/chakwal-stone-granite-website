@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "title": "Residential Portfolio - Chakwal Stone & Granite Co.",
+    "description": "Explore our curated collection of residential projects where premium Chakwal stone, marble, and granite transform houses into timeless architectural masterpieces."
+  },
+  "header": {
+    "eyebrow": "Residential Portfolio",
+    "title": "Architectural Excellence in Every Stone",
+    "description": "Explore our curated collection of residential projects where premium Chakwal stone, marble, and granite transform houses into timeless architectural masterpieces."
+  },
+  "filters": [
+    { "id": "all", "label": "All Projects" },
+    { "id": "elevations", "label": "Elevations" },
+    { "id": "interiors", "label": "Interiors" },
+    { "id": "boundary-walls", "label": "Boundary Walls" },
+    { "id": "landscaping", "label": "Landscaping" }
+  ],
+  "cta": {
+    "title": "Ready to elevate your architectural vision?",
+    "description": "Consult with our stone specialists to select the perfect material for your next residential project.",
+    "buttonLabel": "Request a Portfolio Consultation",
+    "buttonHref": "#contact"
+  },
+  "projects": [
+    {
+      "id": "desert-villa",
+      "title": "The Desert Villa",
+      "description": "A contemporary residence featuring full-height Chakwal stone cladding paired with exterior granite accents for a striking desert-modern facade.",
+      "location": "Islamabad",
+      "category": "elevations",
+      "stones": ["Chakwal Stone Cladding", "Exterior Granite"],
+      "images": {
+        "primary": {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuC23-cXcShWEPiiK-NQVIXaH6qgQWsEweoEJ7dmEv7GR9CNXI5uRZEi4NagUJMiRoMpOpfjCxavJqkOFt1e29J8LVkfbvk2jOfhTYZzaANDOE-mrh1vuVQY7qSR3iDdfd8wieOF2O7W2qs4Uu7nRuilgmVZtusJgLF4DJmmrInHBy30L2U4GsbeEFEOVqN1xcEND33COMjKmW80cjTveA6U-I4Gy-BMwNBlSJVkS_uTcOzCOOdk09IUAaLxYTxvyr3P3chliNdTsWk",
+          "alt": "The Desert Villa exterior with Chakwal stone cladding"
+        },
+        "secondary": [
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDfyHaeSPgUGmRX_QAOazWsokiBQP2FHpN5UZqXNFjXKS1XU6BFRcVxWt5bMEOGipPV9FBkZZ5LaUDV_hw4-dT8Aydsg3nZdUritqD9Yss7V28Et4_eUw1CRtpNawwPtiJNI_kxilS7CVRJoZqaU48mYsjpznxpHMMmzp0KAtsNf-T52tKsl0DO1lhxHut8RAs4sytMOzKN7VyDSEU-9ejPFzxXbQi44sIrAevx0P1tRw0h2hfzki8swa4AJK-m8Q1QmolQr3AAvYA",
+            "alt": "Close-up of Chakwal stone cladding detail"
+          },
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBRv1rehd1qutUGLCUdd0DakByMmeuKIOZtArEsCCepXCLZN-731gf6zBQ8RcuKlilmgW0pbdFZw95VjiKjd6Hk39v_VMe3ydovuX90LnxCzFosvbqRUhVMR4KS6-GHcFSEttOFrSzutid-yIUVn4EUmiH-hy_M3wZL_zC3M7pds9--UNqNUlEQ07EAxxBskJrJMeSmJasuW7xAghr9xt9ps9AaMNbAtjtLLwOK28iyGNBJuvKmKsx9EMRt6Tgau7C3lSXvXr3bqh0",
+            "alt": "Granite accent detail on the villa terrace"
+          }
+        ]
+      }
+    },
+    {
+      "id": "modern-boundary-wall",
+      "title": "Modern Boundary Wall",
+      "description": "A sculptural perimeter wall combining natural stone blocks with refined marble inlay details for a bold street-facing presence.",
+      "location": "Lahore",
+      "category": "boundary-walls",
+      "stones": ["Natural Stone", "Marble Inlays"],
+      "images": {
+        "primary": {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDfyHaeSPgUGmRX_QAOazWsokiBQP2FHpN5UZqXNFjXKS1XU6BFRcVxWt5bMEOGipPV9FBkZZ5LaUDV_hw4-dT8Aydsg3nZdUritqD9Yss7V28Et4_eUw1CRtpNawwPtiJNI_kxilS7CVRJoZqaU48mYsjpznxpHMMmzp0KAtsNf-T52tKsl0DO1lhxHut8RAs4sytMOzKN7VyDSEU-9ejPFzxXbQi44sIrAevx0P1tRw0h2hfzki8swa4AJK-m8Q1QmolQr3AAvYA",
+          "alt": "Modern boundary wall with natural stone"
+        },
+        "secondary": [
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuC23-cXcShWEPiiK-NQVIXaH6qgQWsEweoEJ7dmEv7GR9CNXI5uRZEi4NagUJMiRoMpOpfjCxavJqkOFt1e29J8LVkfbvk2jOfhTYZzaANDOE-mrh1vuVQY7qSR3iDdfd8wieOF2O7W2qs4Uu7nRuilgmVZtusJgLF4DJmmrInHBy30L2U4GsbeEFEOVqN1xcEND33COMjKmW80cjTveA6U-I4Gy-BMwNBlSJVkS_uTcOzCOOdk09IUAaLxYTxvyr3P3chliNdTsWk",
+            "alt": "Marble inlay detail on the boundary wall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "luxury-living-interior",
+      "title": "Luxury Living Interior",
+      "description": "An open-plan living space anchored by a bookmatched marble feature wall that brings depth and warmth to the interior palette.",
+      "location": "Karachi",
+      "category": "interiors",
+      "stones": ["Bookmatched Marble"],
+      "images": {
+        "primary": {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCQrLTs2MY1llwsZNn38rtlNY0NHTS6Bv6qP6EupYfJbXjoVDUcgVNKvT70RWFOd5Cjq5yn1O7gj-intZP6KFmjhy-PrkYQtlhdKzdr2Ywc1gGV0lropbyUGrYu9RxEi82-BtD9169kkG2H90w2-OuuVNL11-f0qzoAdWn_8-UUnp8wuHKb098IeK57fRswW55f_bDPPaaY3nyQ0Pz0sBUYavh23s36cFhdhSd9ZuY1WGSH1eJvogrMhxK-AXwWTATBcoCIrSpvjJA",
+          "alt": "Luxury living interior with bookmatched marble"
+        },
+        "secondary": [
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuC23-cXcShWEPiiK-NQVIXaH6qgQWsEweoEJ7dmEv7GR9CNXI5uRZEi4NagUJMiRoMpOpfjCxavJqkOFt1e29J8LVkfbvk2jOfhTYZzaANDOE-mrh1vuVQY7qSR3iDdfd8wieOF2O7W2qs4Uu7nRuilgmVZtusJgLF4DJmmrInHBy30L2U4GsbeEFEOVqN1xcEND33COMjKmW80cjTveA6U-I4Gy-BMwNBlSJVkS_uTcOzCOOdk09IUAaLxYTxvyr3P3chliNdTsWk",
+            "alt": "Bookmatched marble feature wall close-up"
+          },
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDfyHaeSPgUGmRX_QAOazWsokiBQP2FHpN5UZqXNFjXKS1XU6BFRcVxWt5bMEOGipPV9FBkZZ5LaUDV_hw4-dT8Aydsg3nZdUritqD9Yss7V28Et4_eUw1CRtpNawwPtiJNI_kxilS7CVRJoZqaU48mYsjpznxpHMMmzp0KAtsNf-T52tKsl0DO1lhxHut8RAs4sytMOzKN7VyDSEU-9ejPFzxXbQi44sIrAevx0P1tRw0h2hfzki8swa4AJK-m8Q1QmolQr3AAvYA",
+            "alt": "Living area seating with marble accents"
+          }
+        ]
+      }
+    },
+    {
+      "id": "honed-stone-terrace",
+      "title": "Honed Stone Terrace",
+      "description": "A terraced outdoor living area in the hills, finished with honed travertine paving and textured stone steps for year-round use.",
+      "location": "Murree",
+      "category": "landscaping",
+      "stones": ["Honed Travertine", "Textured Steps"],
+      "images": {
+        "primary": {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBRv1rehd1qutUGLCUdd0DakByMmeuKIOZtArEsCCepXCLZN-731gf6zBQ8RcuKlilmgW0pbdFZw95VjiKjd6Hk39v_VMe3ydovuX90LnxCzFosvbqRUhVMR4KS6-GHcFSEttOFrSzutid-yIUVn4EUmiH-hy_M3wZL_zC3M7pds9--UNqNUlEQ07EAxxBskJrJMeSmJasuW7xAghr9xt9ps9AaMNbAtjtLLwOK28iyGNBJuvKmKsx9EMRt6Tgau7C3lSXvXr3bqh0",
+          "alt": "Honed stone terrace in Murree"
+        }
+      }
+    },
+    {
+      "id": "marble-foyer-entry",
+      "title": "Marble Foyer Entry",
+      "description": "A grand residential entrance finished with polished marble flooring and Chakwal stone wall panels, creating a warm welcome from the moment you step inside.",
+      "location": "Rawalpindi",
+      "category": "interiors",
+      "stones": ["Carrara White Marble", "Chakwal Sandstone"],
+      "images": {
+        "primary": {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuC23-cXcShWEPiiK-NQVIXaH6qgQWsEweoEJ7dmEv7GR9CNXI5uRZEi4NagUJMiRoMpOpfjCxavJqkOFt1e29J8LVkfbvk2jOfhTYZzaANDOE-mrh1vuVQY7qSR3iDdfd8wieOF2O7W2qs4Uu7nRuilgmVZtusJgLF4DJmmrInHBy30L2U4GsbeEFEOVqN1xcEND33COMjKmW80cjTveA6U-I4Gy-BMwNBlSJVkS_uTcOzCOOdk09IUAaLxYTxvyr3P3chliNdTsWk",
+          "alt": "Marble foyer entry with Chakwal stone wall panels"
+        },
+        "secondary": [
+          {
+            "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCQrLTs2MY1llwsZNn38rtlNY0NHTS6Bv6qP6EupYfJbXjoVDUcgVNKvT70RWFOd5Cjq5yn1O7gj-intZP6KFmjhy-PrkYQtlhdKzdr2Ywc1gGV0lropbyUGrYu9RxEi82-BtD9169kkG2H90w2-OuuVNL11-f0qzoAdWn_8-UUnp8wuHKb098IeK57fRswW55f_bDPPaaY3nyQ0Pz0sBUYavh23s36cFhdhSd9ZuY1WGSH1eJvogrMhxK-AXwWTATBcoCIrSpvjJA",
+            "alt": "Polished marble flooring in the foyer"
+          }
+        ]
+      }
+    }
+  ]
+}

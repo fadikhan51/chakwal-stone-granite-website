@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "title": "Customer Testimonials - Chakwal Stone & Granite Co.",
+    "description": "Discover why leading architects, interior designers, and discerning homeowners choose Chakwal Stone for projects that demand absolute permanence and aesthetic excellence."
+  },
+  "header": {
+    "titleLine1": "Enduring Quality,",
+    "titleAccent": "Trusted Voices",
+    "description": "Discover why leading architects, interior designers, and discerning homeowners choose Chakwal Stone for projects that demand absolute permanence and aesthetic excellence."
+  },
+  "cta": {
+    "title": "Begin Your Project",
+    "description": "Consult with our stone specialists to find the perfect material for your next architectural endeavor.",
+    "buttonLabel": "Request a Consultation",
+    "buttonHref": "#contact"
+  },
+  "testimonials": [
+    {
+      "id": "sarah-jenkins",
+      "rating": 5,
+      "featured": true,
+      "quote": "A cornerstone partner for our luxury developments. Their material speaks of geological permanence.",
+      "author": "Sarah Jenkins",
+      "role": "Lead Developer, Summit Estates"
+    },
+    {
+      "id": "elena-rostova",
+      "rating": 5,
+      "quoteSize": "lg",
+      "quote": "The raw texture of their quarried granite completely redefined the facade of our latest contemporary build in the hills. The consistency of the stone and the professionalism of the team at Chakwal are unparalleled in the industry.",
+      "author": "Elena Rostova",
+      "role": "Principal Architect, Horizon Design Studio"
+    },
+    {
+      "id": "marcus-thorne",
+      "rating": 5,
+      "quoteSize": "lg",
+      "quote": "We used their sandstone for a large-scale patio project. The natural color variations are simply stunning, creating a warm, inviting outdoor space that looks like it's been there for a century. Exactly the timeless aesthetic we were aiming for.",
+      "author": "Marcus Thorne",
+      "role": "Landscape Architect"
+    },
+    {
+      "id": "david-chen",
+      "rating": 4,
+      "quote": "Sourcing high-quality marble locally was always a challenge until we found Chakwal. The vein structures in their recent batch were exquisite, perfectly suited for the bespoke kitchen islands in our high-end residential project.",
+      "author": "David Chen",
+      "role": "Interior Designer"
+    },
+    {
+      "id": "harrison-family",
+      "rating": 5,
+      "quote": "From the initial showroom visit to the final delivery at the site, the experience was flawless. Our home now has a character and weight that only authentic, expertly quarried stone can provide.",
+      "author": "The Harrison Family",
+      "role": "Private Homeowners",
+      "image": {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCV1jeroYl7gttwqi-VaTtzyY3CPY-P6RrmqPDwEe-AZkw04c-Ip2c88EkilDbfnWKJaA6gNytrSD4mkrS_VeRAb_iKwPYM9SB0LQAtDB2g-v7Fl9UKhSS5gVhMIDVMbXAuKZjasTl6MVofEuxcvn3RQGWFAw3w1iDEf7O1g8zxl3-5aT3h-5kosYyZYlXFaT_UXU1OJ6DX7Uv5nvnWxCaJ_VVJFBSbmyl8G1ilo5ObLUKjDEa37cBSwck-gH-nEsqJZjshFz0DZGs",
+        "alt": "Modern home exterior featuring textured stone walls"
+      }
+    },
+    {
+      "id": "robert-vance",
+      "rating": 4,
+      "quote": "As a contractor, I appreciate materials that arrive on time and are consistently cut to specification. Chakwal Granite makes my job easier and makes the final product look incredible.",
+      "author": "Robert Vance",
+      "role": "Master Mason"
+    },
+    {
+      "id": "amina-hassan",
+      "rating": 5,
+      "quote": "The Chakwal stone cladding on our villa elevation exceeded every expectation. The warm tones photograph beautifully and have held up flawlessly through two seasons of harsh weather.",
+      "author": "Amina Hassan",
+      "role": "Residential Developer, Potohar Estates",
+      "image": {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBP7qlnygYN3d5ZWiuvrVKKxSgAosNwR3fKEwexdIAtEvpJgSKWrp4agbZRt6NrcrOHjpxYNtmhnXWix5hlPPcNc6g2C1tEjNZ2jlDKUw8iQ81JZLSeWPeBliH09WcBKH7jsQnJn2S-FBW0kUtOCq7qDh_Rpvn0mION__NXzA7D9Eywvq8NPPlnj3piJYOXGE0AlUg2yEawp9iihaShibJ6J0a2jUokvI-_pLQyuZsSzHqk-ijX4gWK6JsQ0Kp15tW7WMp4Y5jsn8c",
+        "alt": "Featured Chakwal Stone wall on a residential facade"
+      }
+    }
+  ]
+}

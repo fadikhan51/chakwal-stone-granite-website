@@ -1,0 +1,39 @@
+{
+  "links": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "id": "products",
+      "label": "Products",
+      "href": "/products"
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "href": "/projects"
+    },
+    {
+      "id": "reviews",
+      "label": "Reviews",
+      "href": "/reviews"
+    }
+  ],
+  "footer": {
+    "quickLinksTitle": "Quick Links",
+    "legalTitle": "Legal",
+    "quickLinks": [
+      { "label": "Home", "href": "/" },
+      { "label": "Products", "href": "/products" },
+      { "label": "Projects", "href": "/projects" },
+      { "label": "Reviews", "href": "/reviews" }
+    ],
+    "legalLinks": [
+      { "label": "Privacy Policy", "href": "#" },
+      { "label": "Terms of Service", "href": "#" },
+      { "label": "Cookie Policy", "href": "#" }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "Chakwal Stone & Granite Co.",
+    "description": "Premium Chakwal Stone, Marble & Granite for timeless architectural spaces."
+  },
+  "hero": {
+    "title": "Premium Chakwal Stone, Marble & Granite for Timeless Spaces",
+    "description": "Supplying durable natural stone, marble, granite, slabs, tiles, wall cladding, and custom-cut solutions for homes, commercial projects, and architectural finishes.",
+    "primaryCta": {
+      "label": "Explore Products",
+      "href": "#products"
+    },
+    "secondaryCta": {
+      "label": "Request a Quote",
+      "href": "#contact"
+    },
+    "image": {
+      "desktop": {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBzKbYePB0CDB5AIxIanc2llVD6fagyEmvR3bwws3v13n-r0TXUk-WaeKS4KK8QAHPi15vIuGjGJYIBrVah6XjK6IUsUasYhkHSK9Lbdj0cfCfWceZLqXmDiFYUirAKX-NwNjAsf-hRMd16BAgGFxGt8BqKsdvylCZfZ46llJf642Cow49eXObF0hGl_19NZ2IAUf0Mt28BL6cmjEaukDxy2ZQ4U4WH1VO28qDh5mqwHdGM6ITyINrKqR2V4JzKU6sQPXLeG_EjNj8",
+        "alt": "Luxury stone villa"
+      },
+      "mobile": {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDfyHaeSPgUGmRX_QAOazWsokiBQP2FHpN5UZqXNFjXKS1XU6BFRcVxWt5bMEOGipPV9FBkZZ5LaUDV_hw4-dT8Aydsg3nZdUritqD9Yss7V28Et4_eUw1CRtpNawwPtiJNI_kxilS7CVRJoZqaU48mYsjpznxpHMMmzp0KAtsNf-T52tKsl0DO1lhxHut8RAs4sytMOzKN7VyDSEU-9ejPFzxXbQi44sIrAevx0P1tRw0h2hfzki8swa4AJK-m8Q1QmolQr3AAvYA",
+        "alt": "Modern boundary wall with natural stone"
+      }
+    }
+  },
+  "intro": {
+    "id": "about",
+    "title": "A Legacy Set in Stone",
+    "paragraphs": [
+      "For generations, Chakwal Stone & Granite Co. has been the premier source for high-quality natural stone. We take pride in unearthing the raw beauty of the earth and refining it into elegant, durable materials for your most ambitious projects.",
+      "From the rugged charm of authentic Chakwal sandstone to the polished sophistication of imported marble and granite, our extensive collection caters to every design aesthetic and structural requirement."
+    ],
+    "image": {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDL2UIYAI83VKfOWHAa_H-GAObb4oqrPiYZUsY1H_4JxK7NBwyPn-sxneJjE-QBOxAJ0EAoKIpBDItxdlyOLX75xDxHCtLNZ1nbT-lzF8QyPv5UKR1lganBAOy1zERg1M4l8qL_BkEkvD-j715qn8OgiCsITsL7QUTBvjJWwtuBrrqWEzgig-1aDFBZLMJKl06dkxEAwkt3nOLor67A446cfb0x5kOdZpDclY3Qb7jQUEH7hgm81EXy6ySY0gbP0YDMRsjtR4OA4ug",
+      "alt": "Stone quarry operations"
+    }
+  },
+  "collection": {
+    "id": "products",
+    "title": "Our Stone Collection",
+    "description": "Discover our meticulously curated selection of premium natural stones, perfect for both interior elegance and exterior endurance.",
+    "items": [
+      {
+        "id": "marble",
+        "title": "Luxury Marble",
+        "description": "Exquisite veining and unparalleled smoothness. Ideal for flooring, countertops, and statement walls.",
+        "linkLabel": "View Collection →",
+        "href": "/products",
+        "image": {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuA3fbg6amwiwwsj3Sy2KxenS9Y90wPnp2r0sIsGM73ew2MJ1DksYG50W-zgLKXFpJrINa0kTl5Ex4hqis68n2l53OgA49NYzdMewVjg1_UK5VwnXFv0WjklNIHiSbaNDN8mPoscbP9mDBU9wEzcgD-xJnt-1SE881Tys9FfRg8i4ubxN9zxII37aREROAU6olmeMMbaupc-Hv5XNoQxf7vx4oddTz1A6ZFf3sLAXAUygVSqGgVyouiE7iM2ZTsT_mLnABa0JNIR1lw",
+          "alt": "Marble Collection"
+        }
+      },
+      {
+        "id": "granite",
+        "title": "Durable Granite",
+        "description": "Unmatched hardness and heat resistance. The perfect choice for high-traffic areas and robust countertops.",
+        "linkLabel": "View Collection →",
+        "href": "/products",
+        "image": {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAhdprETo4HpqtWYzzkrhYuWd9iRIBKGmBMXgYAzrVBeJst-S_noKrKd1rGLHzAUcgX5u6G9eq7W7FcbL7s__kT2gTT7lZq9bYze4iNDdInfSEhjlCdD8_WN08qHAnVQt_e1wo0p9i6urYGp2O3NfyIHCAGCNng2Plq-eDN-ycX2j7wBh7zGYLFoqa5AMAPzVd_zM8rNjeyjlmhUK87PhfK8kcnfZH0ynuJst-nLP0kqd18594W2cCpM81SeVfq8sQCQGkUeUV6kMk",
+          "alt": "Granite Collection"
+        }
+      },
+      {
+        "id": "sandstone",
+        "title": "Natural Sandstone",
+        "description": "Earthy tones and slip-resistant textures. The go-to material for exterior paving and landscaping.",
+        "linkLabel": "View Collection →",
+        "href": "/products",
+        "image": {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDZ-d7yfifIa7bEs41f0wmboy0dt3KqeZyWjPirTptvytQuED_OSwG1R9qYZZRq-wnNjjppzHUPiHF_fueX-pFgi7YcuNd0hXtNFSmGO0ulv3S7n_KQivWbqsZ-iHpHeBDFvhm5UftgNu7yCkuJ9hw-1orF904lKTXBagRfQFx-dXi_M7xLHGw1cbOTRkvOuK2Fu_mJrplLXijTEN-KWGCg1jjbAQm_ViJbWAFJ9HlSqq2zAN8fukdxYF4qS1erZU4GcyVV96Osc7g",
+          "alt": "Natural Sandstone"
+        }
+      }
+    ]
+  },
+  "featured": {
+    "badge": "Signature Product",
+    "title": "Authentic Chakwal Stone",
+    "description": "Our namesake product, sourced directly from the rugged terrains of Chakwal. Known for its distinct warm hues, exceptional durability, and weather-resistant properties, Chakwal Stone is the ultimate choice for distinctive facades, boundary walls, and rustic architectural elements.",
+    "features": [
+      "Naturally weather-resistant and enduring",
+      "Unique, warm earth tones",
+      "Ideal for both cladding and structural use"
+    ],
+    "cta": {
+      "label": "Inquire About Chakwal Stone",
+      "href": "#contact"
+    },
+    "image": {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBP7qlnygYN3d5ZWiuvrVKKxSgAosNwR3fKEwexdIAtEvpJgSKWrp4agbZRt6NrcrOHjpxYNtmhnXWix5hlPPcNc6g2C1tEjNZ2jlDKUw8iQ81JZLSeWPeBliH09WcBKH7jsQnJn2S-FBW0kUtOCq7qDh_Rpvn0mION__NXzA7D9Eywvq8NPPlnj3piJYOXGE0AlUg2yEawp9iihaShibJ6J0a2jUokvI-_pLQyuZsSzHqk-ijX4gWK6JsQ0Kp15tW7WMp4Y5jsn8c",
+      "alt": "Featured Chakwal Stone Wall"
+    }
+  },
+  "whyChooseUs": {
+    "title": "Why Choose Us",
+    "description": "We combine decades of expertise with modern processing techniques to deliver uncompromising quality.",
+    "items": [
+      {
+        "id": "quality",
+        "icon": "workspace_premium",
+        "title": "Premium Quality",
+        "description": "Every stone is carefully inspected and selected to ensure it meets our rigorous standards for strength, color consistency, and finish."
+      },
+      {
+        "id": "processing",
+        "icon": "precision_manufacturing",
+        "title": "Custom Processing",
+        "description": "Our state-of-the-art cutting and polishing facilities allow us to provide custom sizes, shapes, and finishes tailored to your exact specifications."
+      },
+      {
+        "id": "supply",
+        "icon": "local_shipping",
+        "title": "Reliable Supply",
+        "description": "With extensive quarry networks and efficient logistics, we guarantee timely delivery for projects of any scale, from residential to commercial."
+      }
+    ]
+  }
+}
