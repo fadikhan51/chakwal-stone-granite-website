@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
+@import "./icons.css";
+@import "./scrollbar.css";
+@import "./textures.css";
+@import "./products.css";
+@import "./reviews.css";
+@import "./projects.css";
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-body-md antialiased;
+  }
+
+  ::selection {
+    @apply bg-tertiary-container text-tertiary;
+  }
+}
