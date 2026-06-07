@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chakwal Stone &amp; Granite Co.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&amp;family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Hide scrollbar for clean look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #fff8f3; }
+        ::-webkit-scrollbar-thumb { background: #cac6be; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #7a776f; }
+        
+        /* Subtle texture for stone feel */
+        .stone-texture {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#7a776f",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#f6f0ea",
+                        "surface": "#fff8f3",
+                        "on-secondary-container": "#6e6352",
+                        "tertiary-fixed": "#ffdbcc",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#f0e0cb",
+                        "primary-fixed-dim": "#cac6be",
+                        "on-secondary-fixed-variant": "#4f4536",
+                        "on-tertiary-fixed-variant": "#6f381a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-bright": "#fff8f3",
+                        "outline-variant": "#cac6bc",
+                        "secondary": "#685d4c",
+                        "on-background": "#1d1b18",
+                        "primary-container": "#f8f3ea",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#716f68",
+                        "on-primary-fixed": "#1d1c16",
+                        "primary": "#615e57",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e7e1dc",
+                        "surface-tint": "#615e57",
+                        "on-primary-fixed-variant": "#494740",
+                        "surface-variant": "#e7e1dc",
+                        "tertiary-container": "#fff1ec",
+                        "primary-fixed": "#e7e2d9",
+                        "inverse-primary": "#cac6be",
+                        "secondary-fixed-dim": "#d3c5b0",
+                        "on-surface": "#1d1b18",
+                        "surface-dim": "#dfd9d4",
+                        "surface-container-low": "#f9f2ed",
+                        "surface-container-high": "#ede7e2",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb693",
+                        "tertiary": "#8c4e2f",
+                        "on-tertiary-container": "#9f5e3e",
+                        "on-tertiary-fixed": "#351000",
+                        "on-surface-variant": "#49473f",
+                        "on-secondary-fixed": "#221a0e",
+                        "surface-container": "#f3ede7",
+                        "background": "#fff8f3",
+                        "secondary-container": "#f0e0cb",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#32302d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1440px",
+                        "margin-mobile": "24px",
+                        "section-padding": "120px",
+                        "margin-desktop": "80px",
+                        "gutter": "32px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display"],
+                        "label-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "caption": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "headline-sm": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "500" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-tertiary-container selection:text-tertiary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/70 dark:bg-surface-dim/70 backdrop-blur-xl border-b border-outline-variant/30 transition-transform duration-300" id="navbar">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-4">
+<div class="font-display-lg text-headline-sm font-semibold text-on-surface dark:text-inverse-on-surface">
+                Chakwal Stone &amp; Granite Co.
+            </div>
+<div class="hidden md:flex items-center space-x-gutter">
+<a class="font-body-md text-body-md text-tertiary border-b-2 border-tertiary pb-1 font-semibold hover:text-tertiary transition-all" href="#">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300 hover:text-tertiary transition-all" href="#about">About</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300 hover:text-tertiary transition-all" href="#products">Products</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300 hover:text-tertiary transition-all" href="#gallery">Gallery</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300 hover:text-tertiary transition-all" href="#contact">Contact</a>
+</div>
+<div class="hidden md:flex items-center space-x-4">
+<button aria-label="chat" class="p-2 text-primary dark:text-primary-fixed hover:text-tertiary transition-all">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+<a class="px-6 py-3 bg-tertiary text-white rounded-lg font-label-md hover:bg-tertiary-fixed-dim transition-all shadow-[0_8px_24px_rgba(31,29,26,0.04)] active:scale-95 duration-200" href="#contact">
+                    Get a Quote
+                </a>
+</div>
+<!-- Mobile Menu Button -->
+<button class="md:hidden p-2 text-on-surface" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen min-h-[600px] flex items-center justify-center pt-20 overflow-hidden">
+<div class="absolute inset-0 w-full h-full">
+<img alt="Luxury stone villa" class="w-full h-full object-cover object-center brightness-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzKbYePB0CDB5AIxIanc2llVD6fagyEmvR3bwws3v13n-r0TXUk-WaeKS4KK8QAHPi15vIuGjGJYIBrVah6XjK6IUsUasYhkHSK9Lbdj0cfCfWceZLqXmDiFYUirAKX-NwNjAsf-hRMd16BAgGFxGt8BqKsdvylCZfZ46llJf642Cow49eXObF0hGl_19NZ2IAUf0Mt28BL6cmjEaukDxy2ZQ4U4WH1VO28qDh5mqwHdGM6ITyINrKqR2V4JzKU6sQPXLeG_EjNj8"/>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center text-white">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg max-w-4xl mx-auto mb-6 text-on-secondary">
+                Premium Chakwal Stone, Marble &amp; Granite for Timeless Spaces
+            </h1>
+<p class="font-body-lg text-body-lg max-w-2xl mx-auto mb-10 text-on-secondary/90">
+                Supplying durable natural stone, marble, granite, slabs, tiles, wall cladding, and custom-cut solutions for homes, commercial projects, and architectural finishes.
+            </p>
+<div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
+<a class="px-8 py-4 bg-tertiary text-white rounded-lg font-label-md hover:bg-tertiary-fixed-dim transition-all w-full sm:w-auto text-center" href="#products">
+                    Explore Products
+                </a>
+<a class="px-8 py-4 bg-transparent border border-white text-white rounded-lg font-label-md hover:bg-white/10 transition-all w-full sm:w-auto text-center" href="#contact">
+                    Request a Quote
+                </a>
+</div>
+</div>
+</section>
+<!-- Intro Section -->
+<section class="py-section-padding bg-surface" id="about">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">A Legacy Set in Stone</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+                        For generations, Chakwal Stone &amp; Granite Co. has been the premier source for high-quality natural stone. We take pride in unearthing the raw beauty of the earth and refining it into elegant, durable materials for your most ambitious projects.
+                    </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                        From the rugged charm of authentic Chakwal sandstone to the polished sophistication of imported marble and granite, our extensive collection caters to every design aesthetic and structural requirement.
+                    </p>
+<a class="inline-flex items-center text-tertiary font-label-md hover:text-on-tertiary-container transition-colors group" href="#about">
+                        Learn more about our heritage
+                        <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="relative h-[500px] rounded-xl overflow-hidden shadow-lg">
+<img alt="Stone quarry operations" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL2UIYAI83VKfOWHAa_H-GAObb4oqrPiYZUsY1H_4JxK7NBwyPn-sxneJjE-QBOxAJ0EAoKIpBDItxdlyOLX75xDxHCtLNZ1nbT-lzF8QyPv5UKR1lganBAOy1zERg1M4l8qL_BkEkvD-j715qn8OgiCsITsL7QUTBvjJWwtuBrrqWEzgig-1aDFBZLMJKl06dkxEAwkt3nOLor67A446cfb0x5kOdZpDclY3Qb7jQUEH7hgm81EXy6ySY0gbP0YDMRsjtR4OA4ug"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Stone Collection (Product Showcase) -->
+<section class="py-section-padding bg-surface-container-low stone-texture" id="products">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Our Stone Collection</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Discover our meticulously curated selection of premium natural stones, perfect for both interior elegance and exterior endurance.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Product Card 1 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm border border-outline-variant/30 group hover:shadow-md transition-all">
+<div class="h-64 overflow-hidden">
+<img alt="Marble Collection" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3fbg6amwiwwsj3Sy2KxenS9Y90wPnp2r0sIsGM73ew2MJ1DksYG50W-zgLKXFpJrINa0kTl5Ex4hqis68n2l53OgA49NYzdMewVjg1_UK5VwnXFv0WjklNIHiSbaNDN8mPoscbP9mDBU9wEzcgD-xJnt-1SE881Tys9FfRg8i4ubxN9zxII37aREROAU6olmeMMbaupc-Hv5XNoQxf7vx4oddTz1A6ZFf3sLAXAUygVSqGgVyouiE7iM2ZTsT_mLnABa0JNIR1lw"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Luxury Marble</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                            Exquisite veining and unparalleled smoothness. Ideal for flooring, countertops, and statement walls.
+                        </p>
+<a class="text-tertiary font-label-md hover:text-on-tertiary-container transition-colors" href="#">View Collection →</a>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm border border-outline-variant/30 group hover:shadow-md transition-all">
+<div class="h-64 overflow-hidden">
+<img alt="Granite Collection" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhdprETo4HpqtWYzzkrhYuWd9iRIBKGmBMXgYAzrVBeJst-S_noKrKd1rGLHzAUcgX5u6G9eq7W7FcbL7s__kT2gTT7lZq9bYze4iNDdInfSEhjlCdD8_WN08qHAnVQt_e1wo0p9i6urYGp2O3NfyIHCAGCNng2Plq-eDN-ycX2j7wBh7zGYLFoqa5AMAPzVd_zM8rNjeyjlmhUK87PhfK8kcnfZH0ynuJst-nLP0kqd18594W2cCpM81SeVfq8sQCQGkUeUV6kMk"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Durable Granite</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                            Unmatched hardness and heat resistance. The perfect choice for high-traffic areas and robust countertops.
+                        </p>
+<a class="text-tertiary font-label-md hover:text-on-tertiary-container transition-colors" href="#">View Collection →</a>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm border border-outline-variant/30 group hover:shadow-md transition-all">
+<div class="h-64 overflow-hidden">
+<img alt="Natural Sandstone" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ-d7yfifIa7bEs41f0wmboy0dt3KqeZyWjPirTptvytQuED_OSwG1R9qYZZRq-wnNjjppzHUPiHF_fueX-pFgi7YcuNd0hXtNFSmGO0ulv3S7n_KQivWbqsZ-iHpHeBDFvhm5UftgNu7yCkuJ9hw-1orF904lKTXBagRfQFx-dXi_M7xLHGw1cbOTRkvOuK2Fu_mJrplLXijTEN-KWGCg1jjbAQm_ViJbWAFJ9HlSqq2zAN8fukdxYF4qS1erZU4GcyVV96Osc7g"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Natural Sandstone</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                            Earthy tones and slip-resistant textures. The go-to material for exterior paving and landscaping.
+                        </p>
+<a class="text-tertiary font-label-md hover:text-on-tertiary-container transition-colors" href="#">View Collection →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Chakwal Stone -->
+<section class="py-section-padding bg-surface">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="bg-primary-container rounded-2xl overflow-hidden flex flex-col md:flex-row items-center">
+<div class="w-full md:w-1/2 p-12 lg:p-20">
+<span class="inline-block px-3 py-1 bg-tertiary/10 text-tertiary font-label-md rounded-full mb-6">Signature Product</span>
+<h2 class="font-headline-lg text-headline-lg text-on-primary-container mb-6">Authentic Chakwal Stone</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                        Our namesake product, sourced directly from the rugged terrains of Chakwal. Known for its distinct warm hues, exceptional durability, and weather-resistant properties, Chakwal Stone is the ultimate choice for distinctive facades, boundary walls, and rustic architectural elements.
+                    </p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-tertiary mr-3">check_circle</span>
+<span class="font-body-md text-on-surface-variant">Naturally weather-resistant and enduring</span>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-tertiary mr-3">check_circle</span>
+<span class="font-body-md text-on-surface-variant">Unique, warm earth tones</span>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-tertiary mr-3">check_circle</span>
+<span class="font-body-md text-on-surface-variant">Ideal for both cladding and structural use</span>
+</li>
+</ul>
+<a class="px-8 py-4 bg-tertiary text-white rounded-lg font-label-md hover:bg-tertiary-fixed-dim transition-all inline-block" href="#contact">
+                        Inquire About Chakwal Stone
+                    </a>
+</div>
+<div class="w-full md:w-1/2 h-[400px] md:h-[600px]">
+<img alt="Featured Chakwal Stone Wall" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP7qlnygYN3d5ZWiuvrVKKxSgAosNwR3fKEwexdIAtEvpJgSKWrp4agbZRt6NrcrOHjpxYNtmhnXWix5hlPPcNc6g2C1tEjNZ2jlDKUw8iQ81JZLSeWPeBliH09WcBKH7jsQnJn2S-FBW0kUtOCq7qDh_Rpvn0mION__NXzA7D9Eywvq8NPPlnj3piJYOXGE0AlUg2yEawp9iihaShibJ6J0a2jUokvI-_pLQyuZsSzHqk-ijX4gWK6JsQ0Kp15tW7WMp4Y5jsn8c"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-section-padding bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Why Choose Us</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    We combine decades of expertise with modern processing techniques to deliver uncompromising quality.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center">
+<div class="w-16 h-16 mx-auto bg-tertiary-container rounded-full flex items-center justify-center mb-6 text-tertiary">
+<span class="material-symbols-outlined text-3xl">workspace_premium</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Premium Quality</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Every stone is carefully inspected and selected to ensure it meets our rigorous standards for strength, color consistency, and finish.
+                    </p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 mx-auto bg-tertiary-container rounded-full flex items-center justify-center mb-6 text-tertiary">
+<span class="material-symbols-outlined text-3xl">precision_manufacturing</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Custom Processing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Our state-of-the-art cutting and polishing facilities allow us to provide custom sizes, shapes, and finishes tailored to your exact specifications.
+                    </p>
+</div>
+<div class="text-center">
+<div class="w-16 h-16 mx-auto bg-tertiary-container rounded-full flex items-center justify-center mb-6 text-tertiary">
+<span class="material-symbols-outlined text-3xl">local_shipping</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Reliable Supply</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        With extensive quarry networks and efficient logistics, we guarantee timely delivery for projects of any scale, from residential to commercial.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-inverse-surface w-full border-t border-outline-variant pt-section-padding pb-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="col-span-1 md:col-span-2">
+<div class="font-display-lg text-headline-md text-on-surface mb-6">
+                    Chakwal Stone &amp; Granite Co.
+                </div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mb-8">
+                    Elevating architectural spaces with premium, durable natural stone sourced with precision.
+                </p>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-4">Quick Links</h4>
+<ul class="space-y-3 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-tertiary hover:translate-x-1 transition-transform duration-300" href="#">Home</a></li>
+<li><a class="text-on-surface-variant hover:text-tertiary hover:translate-x-1 transition-transform duration-300" href="#about">About Us</a></li>
+<li><a class="text-on-surface-variant hover:text-tertiary hover:translate-x-1 transition-transform duration-300" href="#products">Products</a></li>
+<li><a class="text-on-surface-variant hover:text-tertiary hover:translate-x-1 transition-transform duration-300" href="#contact">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-4">Legal</h4>
+<ul class="space-y-3 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-tertiary hover:translate-x-1 transition-transform duration-300" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-tertiary hover:translate-x-1 transition-transform duration-300" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-tertiary hover:translate-x-1 transition-transform duration-300" href="#">Cookie Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-16 pt-8 border-t border-outline-variant/50 flex flex-col md:flex-row justify-between items-center">
+<p class="font-body-md text-body-md text-on-surface-variant opacity-80 hover:opacity-100">
+                © 2024 Chakwal Stone &amp; Granite Co. All rights reserved.
+            </p>
+<div class="flex space-x-4 mt-4 md:mt-0">
+<a class="text-on-surface-variant hover:text-tertiary transition-colors" href="#"><span class="material-symbols-outlined">link</span></a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple script for sticky nav background
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body></html>
